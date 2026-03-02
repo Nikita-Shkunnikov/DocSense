@@ -1,0 +1,68 @@
+# --- Базы данных и временные файлы SQLite ---
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+
+# --- Секреты и конфиги ---
+.env
+*.key
+*.pem
+*.cert
+secrets/
+*.log
+config.json
+
+# --- Python / Окружение ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+build/
+dist/
+*.spec
+
+# --- Тяжелые данные ---
+*.bin
+*.onnx
+*.pt
+*.pth
+data/
+exports/
+
+# --- Интерфейс и сборка (Flet / Flutter) ---
+build/
+dist/
+__pypackages__/
+
+# --- IDE (PyCharm, VS Code) ---
+.idea/
+.vscode/
+*.swp
+*.iws
+*.iml
+*.ipr
+out/
+
+# --- Системные файлы ---
+.DS_Store
+Thumbs.db
+*.exe
+*.dll
+*.so
+*.dylib
+drivers/
+
+# --- Тесты ---
+.pytest_cache/
+.coverage
+htmlcov/
